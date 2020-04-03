@@ -18,7 +18,12 @@ Use the command:
 ```sh
 npm install @elyra-ai/canvas --save-dev
 ```
-or add this to your package.json file and run
+or add this to your package.json file:
+
+```
+  "@elyra/canvas": "x.x.x"
+```
+and the run
 ```sh
 npm install
 ```
