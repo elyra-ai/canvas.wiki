@@ -23,7 +23,7 @@ or add this to your package.json file:
 ```
   "@elyra/canvas": "x.x.x"
 ```
-and the run
+where x.x.x is the latest build and then run:
 ```sh
 npm install
 ```
