@@ -1,17 +1,17 @@
 # Welcome to the canvas Wiki
 
 canvas wiki contains three main areas:
-* [Common Canvas](https://github.com/elyra-ai/canvas/wiki/2.0-Common-Canvas-Documentation) - This is the reusable canvas functionality which is packaged into an npm module and deployed on the whitewater npm registry. It provides a way for an application to display a flow of data operations to the user and to allow the user to interact with the display to modify the flow. Common canvas is a react component which can be imported and is assisted by a regular JavaScript class called ObjectModel which handles the internal data model of the flow. You can see the documentation on how to use common canvas in your application.
+* [Common Canvas](https://github.com/elyra-ai/canvas/wiki/2.0-Common-Canvas-Documentation) - This is the reusable canvas functionality which is packaged into an NPM module and deployed on the NPM registry. It provides a way for an application to display a flow of data operations to the user and to allow the user to interact with the display to modify the flow. Common canvas is a react component which can be imported, and is assisted by a regular JavaScript class called CanvasController which provides an API and handles the internal data model of the flow. 
 
-* [Common Properties](https://github.com/elyra-ai/canvas/wiki/3.0-Common-Properties-documentation) - This is the reusable canvas functionality which is packaged into an npm module and deployed on the whitewater npm registry.
+* [Common Properties](https://github.com/elyra-ai/canvas/wiki/3.0-Common-Properties-documentation) - This is the reusable canvas functionality which is packaged into an NPM module and deployed on the NPM registry.
 
-* [The Test Harness](https://github.com/elyra-ai/canvas/wiki/4.0-The-Test-Harness) - This provides a node.js app which serves a UI which allows you to test the common canvas and common properties components.
+* [The Test Harness](https://github.com/elyra-ai/canvas/wiki/4.0-The-Test-Harness) - This provides a node.js app which serves a UI which allows you to try out various features of the common canvas and common properties components. Bear in mind this is not supposed to be a fully functional app but is, as the name suggests, a framework for testing.
 
 ## Installation
 
-You'll need to build your application with common canvas. Assuming you're setup to use Artifactory's npm, follow these steps:
+You'll need to build your application with common canvas. 
 
-* common-canvas requires react, react-dom, react-intl, and react-redux libraries to be installed.  See peerDependencies for versions requirements.
+* common-canvas requires react, react-dom, react-intl, and react-redux libraries to be installed.  See peerDependencies in package.json for versions requirements.
 
 Use the command:
 ```sh
