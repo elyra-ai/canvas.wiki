@@ -1,6 +1,7 @@
 # Welcome to the canvas Wiki
 
-canvas wiki contains three main areas:
+The elyra-ai/canvas repo contains three main components:
+
 * [Common Canvas](https://github.com/elyra-ai/canvas/wiki/2.0-Common-Canvas-Documentation) - This is the reusable canvas functionality which is packaged into an NPM module and deployed on the NPM registry. It provides a way for an application to display a flow of data operations to the user and to allow the user to interact with the display to modify the flow. Common canvas is a react component which can be imported, and is assisted by a regular JavaScript class called CanvasController which provides an API and handles the internal data model of the flow. 
 
 * [Common Properties](https://github.com/elyra-ai/canvas/wiki/3.0-Common-Properties-documentation) - This is the reusable canvas functionality which is packaged into an NPM module and deployed on the NPM registry.
