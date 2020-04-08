@@ -16,7 +16,7 @@ You'll need to build your application with common canvas.
 
 Use the command:
 ```sh
-npm install @elyra-ai/canvas --save-dev
+npm install @elyra/canvas --save-dev
 ```
 or add this to your package.json file:
 
@@ -37,11 +37,11 @@ If you want to provide translations for your own application's text you can impo
 
 ```js
 import { IntlProvider } from "react-intl";
-import CommandActionsBundles from "@elyra-ai/canvas/locales/command-actions/locales";
-import CommonCanvasBundles from "@elyra-ai/canvas/locales/common-canvas/locales";
-import CommonPropsBundles from "@elyra-ai/canvas/locales/common-properties/locales";
-import PaletteBundles from "@elyra-ai/canvas/locales/palette/locales";
-import ToolbarBundles from "@elyra-ai/canvas/locales/toolbar/locales";
+import CommandActionsBundles from "@elyra/canvas/locales/command-actions/locales";
+import CommonCanvasBundles from "@elyra/canvas/locales/common-canvas/locales";
+import CommonPropsBundles from "@elyra/canvas/locales/common-properties/locales";
+import PaletteBundles from "@elyra/canvas/locales/palette/locales";
+import ToolbarBundles from "@elyra/canvas/locales/toolbar/locales";
 
 class App extends React.Component {
 
