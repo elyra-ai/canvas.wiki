@@ -1,4 +1,4 @@
-# Welcome to the canvas Wiki
+# Welcome to the Elyra canvas Wiki
 
 The elyra-ai/canvas repo contains three main components:
 
