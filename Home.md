@@ -47,6 +47,9 @@ class App extends React.Component {
 
 constructor() {
     this.locale = "en";
+    // Create messages object once (here in constructor) - do not create messages
+    // in the render method, otherwise unnecessary renders inside
+    // common-canvas/common-properties will be performed.
     this.messages = this._getMessages(
         this.locale,
         [CommandActionsBundles, CommonCanvasBundles, CommonPropsBundles,
