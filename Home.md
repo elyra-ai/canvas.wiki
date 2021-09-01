@@ -31,7 +31,7 @@ npm install
 ## Localization
 You must wrapper `<CommonCanvas>` and `<CommonProperties>` in an `<IntlProvider>` object.
 
-If you want to display translated text, the sample code below shows how `<IntlProvider>` should be initialized. Your code can set `this.locale` to indicate which language should override the default which, in this sample code, is set to english `en`. The default locale will be used if `this.locale` is set to a language which is not currently supported.
+If you want to display translated text, the sample code below shows how `<IntlProvider>` should be initialized. Your code can set `this.locale` to indicate which language should override the default which, in this sample code, is set to English `en`. The default locale will be used if `this.locale` is set to a language which is not currently supported.
 
 If you want to provide translations for your own application's text you can import your own bundles and load them into the `this.messages` object along with the common canvas and common properties text. If you do this you will have to move `<IntlProvider/>` so that it wrappers your React objects as well as `<CommonCanvas/>` and/or `<CommonProperties>`.
 
